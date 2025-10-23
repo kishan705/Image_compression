@@ -4,8 +4,8 @@ This repository demonstrates two powerful approaches to image compression using 
 
 ## 🎓 Project Information
 
-**Author:** Sanyam Jain  
-**Roll No:** 22124053  
+**Author:** Kishan Amaliya
+**Roll No:** 22124024 
 **Course:** Undergraduate Project  
 
 ## 📝 Overview
