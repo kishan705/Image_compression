@@ -1,5 +1,14 @@
 # Image Compression Project
-
+![Python](https://img.shields.io/badge/Python-Programming-3776AB.svg?logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C.svg?logo=pytorch&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Data_Science-013243.svg?logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-Classical_ML-F7931E.svg?logo=scikit-learn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626.svg?logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-Environment-F9AB00.svg?logo=googlecolab&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Data_Visualization-11557c.svg)
+![Pillow](https://img.shields.io/badge/Pillow-Image_Processing-00599C.svg)
+![Autoencoders](https://img.shields.io/badge/Autoencoders-Neural_Networks-8e44ad.svg)
+![PCA](https://img.shields.io/badge/PCA-Dimensionality_Reduction-27ae60.svg)
 This repository demonstrates two powerful approaches to image compression using machine learning and signal processing techniques. The project showcases both **Autoencoders** (deep learning approach) and **Principal Component Analysis (PCA)** (classical approach) for compressing and reconstructing images.
 
 ## 🎓 Project Information
