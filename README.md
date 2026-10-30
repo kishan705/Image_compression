@@ -9,6 +9,9 @@
 ![Pillow](https://img.shields.io/badge/Pillow-Image_Processing-00599C.svg)
 ![Autoencoders](https://img.shields.io/badge/Autoencoders-Neural_Networks-8e44ad.svg)
 ![PCA](https://img.shields.io/badge/PCA-Dimensionality_Reduction-27ae60.svg)
+
+
+
 This repository demonstrates two powerful approaches to image compression using machine learning and signal processing techniques. The project showcases both **Autoencoders** (deep learning approach) and **Principal Component Analysis (PCA)** (classical approach) for compressing and reconstructing images.
 
 ## 🎓 Project Information
